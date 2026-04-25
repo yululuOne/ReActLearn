@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(poetry install *)",
+      "Bash(poetry run *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(pkill -f \"uvicorn\")",
+      "Bash(pkill -f \"vite\")",
+      "Bash(curl *)",
+      "Bash(python -m json.tool)",
+      "Bash(taskkill /F /IM python.exe)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //F //PID 47828)",
+      "Bash(taskkill //F //PID 13204)",
+      "Bash(taskkill //F //PID 50356)",
+      "Bash(taskkill //F //PID 27132)",
+      "Bash(tasklist *)",
+      "Bash(git checkout *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
