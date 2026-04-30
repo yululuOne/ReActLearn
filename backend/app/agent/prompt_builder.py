@@ -1,5 +1,7 @@
 class PromptBuilder:
     def build(self, user_message: str, memory: list[dict], tools_desc: str) -> str:
+        # 这个 prompt 本质上是给模型的执行协议：
+        # 它同时描述了可用工具、必须遵守的 JSON 结构，以及当前上下文。
         return f"""
 你是一个 ReAct Agent。
 
